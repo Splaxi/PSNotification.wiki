@@ -1,5 +1,5 @@
 ### **Intro**
-So you want to be able to notify someone when a cmdlet is done running? You read about the magical Invoke-D365LogicApp cmdlet?
+So you want to be able to notify someone when a cmdlet is done running? You read about the magical Invoke-PSNMessage cmdlet?
 
 This will guide you through on how to configure everything inside the Azure Portal.
 
@@ -10,7 +10,7 @@ You will need the following **before** you can start:
    - Email license assigned
 
 ### **Prepare**
-Download a copy of the file [AzureLogicApp-Template.json](https://raw.githubusercontent.com/d365collaborative/d365fo.tools/master/AzureLogicApp-Template.json)
+Download a copy of the file [AzureLogicApp-Template.json](https://raw.githubusercontent.com/Splaxi/PSNotification/master/AzureLogicApp-Template.json)
  and save if on your computer.
 
 ### **Implementation**
